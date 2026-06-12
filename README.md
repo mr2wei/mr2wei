@@ -1,6 +1,7 @@
 <!-- <h1 align="center">Hi, I'm Wei 👋</h1> -->
-<img src = "https://i.imgur.com/fL2eLD1.jpeg" />
-
+<a href="https://mr2wei.github.io">
+  <img src="https://i.imgur.com/fL2eLD1.jpeg" alt="Wei's profile image" />
+</a>
 <!-- <p align="center">
   CS grad building AI applications, full-stack systems, and robotics research. 
 </p> -->
