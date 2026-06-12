@@ -1,7 +1,10 @@
 <!-- <h1 align="center">Hi, I'm Wei 👋</h1> -->
-<a href="https://mr2wei.github.io">
-  <img src="https://i.imgur.com/fL2eLD1.jpeg" alt="Wei's profile image" />
-</a>
+<div align="center">
+  <a href="https://mr2wei.github.io">
+    <img src="https://i.imgur.com/fL2eLD1.jpeg" alt="Wei's profile image" width="85%" />
+  </a>
+</div>
+
 <!-- <p align="center">
   CS grad building AI applications, full-stack systems, and robotics research. 
 </p> -->
@@ -52,14 +55,23 @@ Outside of code I'm into photography, bouldering, board games, and finding good 
 
 ---
 
+### Work experience
+
+| Role | Organization | Brief description |
+|---|---|---|
+| **Research Assistant** | HIRO Lab, CU Boulder <br> *Oct 2023 – Current* | Co-designed and evaluated the CRED active preference learning algorithm (published at ICRA 2026). Developed Python simulations, ran a 25-participant user study, and co-authored a causal influence paper (Causal-HRI 2024). |
+| **Research Assistant** | ARPG, CU Boulder <br> *Jun 2025 – Aug 2025* | Engineered an LLM-driven multi-step spatial-temporal querying reasoning system with RAG and LangGraph. Built a custom Kotlin/Android app using Google ARCore for real-time 6-DOF pose collection. |
+| **R&D Software Engineering Intern** | Keysight Technologies <br> *Jun 2024 – Aug 2024* | Developed a chatbot (Azure, TypeScript, React, Flask) that cut Jira support ticket response times from 3 days to 30 seconds, outperforming Confluence search in relevancy by 80%. |
+
+---
+
 ### Featured projects
 
 | Project | What it is |
 |---|---|
-| [**cuda-nn-framework**](https://github.com/mr2wei/cuda-nn-framework) | A neural network framework written from scratch in CUDA/C++, with custom kernels for forward/backward propagation, optimizers, and loss functions. |
-| [**bluesky-bigclam-feed-EDA**](https://github.com/mr2wei/bluesky-bigclam-feed-EDA) | Overlapping community detection on a large Bluesky interaction graph using a from-scratch BigCLAM implementation, with a community-based feed recommender. |
-| [**AI-PDF-Summariser**](https://github.com/mr2wei/AI-PDF-Summariser) | A React app that uses LLMs to read, summarise, and answer questions over PDFs like academic papers. [Live demo](https://mr2wei.github.io/AI-PDF-Summariser) |
-| [**Personal site**](https://github.com/mr2wei/mr2wei.github.io) | My portfolio: research, publications, projects, and photography. |
+| [**Colorado Space Grant Capstone — EVA**](https://github.com/EricGosnell/Environmental-Variance-Analyzer) | Full-stack REST-style API and frontend in React/TypeScript for a NASA-sponsored environmental monitoring platform with geospatial mapping and sensor trend analysis. |
+| [**Autonomous Grocery Shopping Robot**](https://github.com/weiiitt/Grocery-Shopper) | Real-time object segmenting and pick-and-place system using YOLO and FastSAM computer vision pipeline with inverse kinematics for a 7-DOF TIAGo robotic arm. |
+| [**PDF.ai**](https://github.com/edkiernan/PDF.ai-CSCI3308) | Full-stack PDF summarization web application with multi-user support, integrated with Google VertexAI, PostgreSQL, and Express/Node.js. |
 
 ---
 <!-- 
